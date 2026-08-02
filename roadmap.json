@@ -1,0 +1,114 @@
+{
+  "schemaVersion": "compound-gpid-roadmap-v1",
+  "created": "2026-08-02",
+  "milestones": [
+    {
+      "id": "project-framing-and-colleague-consultation",
+      "title": "Project Framing and Colleague Consultation",
+      "objective": "Prepare a presentation that defines the problem, compares the two pathways, and provides concrete methodological options for colleague prioritization.",
+      "status": "in-progress",
+      "features": [
+        {
+          "id": "problem-statement-and-design-criteria",
+          "title": "Problem statement and design criteria",
+          "status": "unstarted",
+          "plan": null
+        },
+        {
+          "id": "conceptually-grounded-alternative-income-group-pathway",
+          "title": "Conceptually grounded alternative income-group pathway",
+          "status": "unstarted",
+          "plan": null
+        },
+        {
+          "id": "multidimensional-development-classification-pathway",
+          "title": "Multidimensional development classification pathway",
+          "status": "unstarted",
+          "plan": null
+        },
+        {
+          "id": "candidate-methods-and-trade-offs",
+          "title": "Candidate methods and trade-offs",
+          "status": "unstarted",
+          "plan": null
+        },
+        {
+          "id": "colleague-discussion-materials-and-priority-setting-questions",
+          "title": "Colleague discussion materials and priority-setting questions",
+          "status": "unstarted",
+          "plan": null
+        }
+      ]
+    },
+    {
+      "id": "machine-readable-literature-and-resource-base",
+      "title": "Machine-Readable Literature and Resource Base",
+      "objective": "Create a provenance-preserving, machine-readable evidence base in parallel with the presentation.",
+      "status": "in-progress",
+      "features": [
+        {
+          "id": "inventory-all-resources-while-retaining-original-files",
+          "title": "Inventory all resources while retaining original files",
+          "status": "unstarted",
+          "plan": null
+        },
+        {
+          "id": "convert-resources-and-papers-to-markdown-using-microsoft-markitdown",
+          "title": "Convert resources and papers to Markdown using Microsoft markitdown",
+          "status": "unstarted",
+          "plan": null
+        },
+        {
+          "id": "store-original-to-markdown-mappings-and-conversion-metadata-in-json",
+          "title": "Store original-to-Markdown mappings and conversion metadata in JSON",
+          "status": "unstarted",
+          "plan": null
+        },
+        {
+          "id": "create-one-brief-literature-summary-markdown-file-per-paper",
+          "title": "Create one brief literature-summary Markdown file per paper",
+          "status": "unstarted",
+          "plan": null
+        },
+        {
+          "id": "apply-compound-gpid-cr-research-workflow-and-evidence-provenance-practices",
+          "title": "Apply Compound GPID CR research workflow and evidence-provenance practices",
+          "status": "unstarted",
+          "plan": null
+        }
+      ]
+    },
+    {
+      "id": "priority-decision-and-research-design",
+      "title": "Priority Decision and Research Design",
+      "objective": "Translate colleague feedback and the literature review into a focused research agenda.",
+      "status": "unstarted",
+      "features": [
+        {
+          "id": "record-agreed-priorities-and-decision-criteria",
+          "title": "Record agreed priorities and decision criteria",
+          "status": "unstarted",
+          "plan": null
+        },
+        {
+          "id": "select-lead-and-secondary-pathways",
+          "title": "Select lead and secondary pathways",
+          "status": "unstarted",
+          "plan": null
+        },
+        {
+          "id": "shortlist-indicators-and-assess-coverage-frequency-and-temporal-comparability",
+          "title": "Shortlist indicators and assess coverage frequency and temporal comparability",
+          "status": "unstarted",
+          "plan": null
+        },
+        {
+          "id": "select-approaches-for-empirical-testing-and-define-next-analytical-deliverables",
+          "title": "Select approaches for empirical testing and define next analytical deliverables",
+          "status": "unstarted",
+          "plan": null
+        }
+      ]
+    }
+  ]
+}
