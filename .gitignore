@@ -31,3 +31,9 @@
 
 # Compound GPID local config (user-specific, never commit)
 compound-gpid.local.md
+
+# macOS Finder metadata
+.DS_Store
+
+# Local resource attachment
+resources/income groups.eml
