@@ -1,0 +1,176 @@
+---
+title: "New Income Groups"
+subtitle: "Milestone 1 colleague consultation"
+author: "GPID Team"
+date: "2026-08-02"
+---
+
+## Why this meeting
+
+<div class="lead">
+We are testing two serious pathways for improving country classification and we
+want practical feedback on what to prioritize next.
+</div>
+
+- Today is a structured discussion, not a forced final decision.
+- We will compare pathways, methods, and evidence needs.
+
+::: {.notes}
+Set the tone: decision-structuring session. Mention that parallel or hybrid
+next steps are explicitly allowed.
+:::
+
+## Why revisit income groups now?
+
+- The current system is useful for communication and operations.
+- But three concerns keep shaping the project's diagnosis and internal discussion.
+- If left unresolved, they can limit how informative group labels are.
+
+::: {.notes}
+Anchor in continuity first to avoid framing this as "replace everything".
+:::
+
+## The three concerns
+
+<div class="card-grid">
+  <div class="card">
+    <strong>Threshold logic</strong><br>
+    The conceptual basis for boundaries is not transparent enough.
+  </div>
+  <div class="card">
+    <strong>Income-only lens</strong><br>
+    Income misses major development differences across countries.
+  </div>
+  <div class="card">
+    <strong>High-income line</strong><br>
+    The current line may be too low to represent a strong development standard.
+  </div>
+</div>
+
+::: {.notes}
+Keep all three co-equal per ND-project-framing-and-colleague-consultation-004.
+:::
+
+## What a better system should achieve
+
+- Clear and defensible concept behind group boundaries
+- Easy to explain and operationally useful
+- Global coverage and regular update feasibility
+- Temporal comparability across years
+- Robustness to indicator and method changes
+- Explicit handling of data availability and data quality
+
+::: {.notes}
+These are design considerations, not hard filters at this stage.
+:::
+
+## Pathway 1 keeps continuity but changes the logic behind thresholds
+
+- Keep an income-based backbone so the final output remains familiar.
+- Ask a small set of development indicators to explain why boundaries should
+  sit where they do.
+- Test whether better threshold logic can improve the current architecture
+  without replacing it.
+
+::: {.notes}
+Baseline remains current World Bank income groups per ND-001.
+:::
+
+## Two ways to test Pathway 1 first
+
+- **Anchor-based calibration**
+  - Plain-language test: can a small anchor set justify threshold shifts?
+  - Evidence needed next: anchor rule, sensitivity checks, and stability over
+    time
+- **Score-to-threshold mapping**
+  - Plain-language test: can a transparent development score map back to
+    usable income thresholds?
+  - Evidence needed next: weighting rule, cutoff governance, and an
+    interpretation check
+
+## Pathway 2 would classify development more directly
+
+- Combine income and non-income indicators directly.
+- Do not force all differences back into one income cutoff.
+- Test whether the added richness is worth the added complexity.
+
+## Three ways to test Pathway 2 first
+
+- **Cluster-based typology**
+  - Plain-language test: do the resulting groups look stable and interpretable?
+  - Evidence needed next: stability checks and clear narratives for each group
+- **Composite index with bands**
+  - Plain-language test: does a summary score stay understandable without
+    hiding too much?
+  - Evidence needed next: weighting sensitivity, cutoff sensitivity, and a
+    missing-data rule
+- **Bottleneck rule**
+  - Plain-language test: do minimum standards reveal weak links in a useful
+    way?
+  - Evidence needed next: threshold rules, exception handling, and a
+    missing-data rule
+
+## How we should compare the pathways at this stage
+
+<div class="muted">
+This is a discussion rubric, not a scorecard.
+</div>
+
+::: {.compact-table}
+| Consideration | What we would ask of Pathway 1 | What we would ask of Pathway 2 |
+|---|---|---|
+| Interpretability | Can colleagues explain the threshold logic simply? | Can the profiles be described without heavy technical translation? |
+| Conceptual coverage | Does the anchor set capture the development distinctions we care about? | Do the chosen dimensions reflect meaningful differences, not just more variables? |
+| Updating routine | Can the required indicators be updated regularly? | Can the same profile logic be maintained as data vintages change? |
+| Time comparability | Would reclassification over time be interpretable? | Can group changes be separated from data and method revisions? |
+| Data quality handling | How sensitive is the approach to missing or noisy indicators? | What happens when one key dimension is weakly measured? |
+| Transparency burden | Can we explain the normative choices clearly? | Can we defend weighting, clustering, or threshold rules clearly? |
+:::
+
+## What the literature review still needs to settle
+
+- Does the evidence favor reforming the income architecture, replacing it, or
+  testing both in parallel first?
+- Which method families look most credible once source verification is
+  complete?
+- Where do the biggest evidence gaps remain on coverage, comparability, and
+  data quality?
+
+<div class="muted">
+Current synthesis is still provisional and stays in speaking notes until the
+source verification pass is complete.
+</div>
+
+::: {.notes}
+Keep the provisional synthesis verbal only at this stage. The current
+speaker-notes-only claims remain: income-backbone reform remains viable,
+multidimensional classification remains viable, and a hybrid architecture is
+plausible but still provisional. These correspond to PC021-PC023 in the
+evidence map.
+:::
+
+## Which questions should guide the next phase?
+
+::: {.question-list}
+1. Which pathway should lead the next phase?
+2. Should we run both pathways in parallel for a limited period?
+3. Is a hybrid architecture more useful than either pathway alone?
+4. Which method family inside each pathway deserves first testing?
+5. What evidence would most help narrow choices quickly?
+:::
+
+## What we want to leave with today
+
+- A lead pathway, or a timeboxed case for testing both pathways in parallel
+- One or two method families to examine first within each active pathway
+- A short list of evidence gaps that must be closed before narrowing further
+
+## Appendix: technical notes if useful
+
+- Definitions and method details
+- Evidence caveats and claim status references
+- Source pointers for follow-up reading
+
+::: {.notes}
+Keep heavy technical points in appendix or speaking notes only.
+:::

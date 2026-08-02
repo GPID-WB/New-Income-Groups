@@ -39,6 +39,18 @@
           "plan": null
         },
         {
+          "id": "allow-and-record-hybrid-architecture-outcomes-in-consultation-materials",
+          "title": "Allow and record hybrid architecture outcomes in consultation materials",
+          "status": "unstarted",
+          "plan": null
+        },
+        {
+          "id": "keep-data-availability-and-data-quality-handling-explicit-in-comparison-criteria",
+          "title": "Keep data availability and data-quality handling explicit in comparison criteria",
+          "status": "unstarted",
+          "plan": null
+        },
+        {
           "id": "document-project-scope-and-roadmap-in-readme",
           "title": "Document project scope and roadmap in README",
           "status": "done",

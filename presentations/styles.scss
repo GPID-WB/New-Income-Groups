@@ -1,0 +1,64 @@
+/* Created: 2026-08-02 */
+/*-- scss:defaults --*/
+$body-bg: #f6f2ea;
+$body-color: #122027;
+$link-color: #006c67;
+$presentation-heading-color: #0f3d4d;
+$presentation-heading-font: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+$font-family-sans-serif: "Avenir Next", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+$presentation-font-size-root: 35px;
+$presentation-h1-font-size: 2.05em;
+$presentation-h2-font-size: 1.45em;
+
+/*-- scss:rules --*/
+.reveal .slides section {
+  border-top: 8px solid #d6b36a;
+  padding-top: 0.4em;
+}
+
+.reveal .slide h2 {
+  letter-spacing: 0.01em;
+  margin-bottom: 0.45em;
+}
+
+.reveal .slide ul,
+.reveal .slide ol {
+  line-height: 1.28;
+}
+
+.reveal .slide .lead {
+  font-size: 1.15em;
+  line-height: 1.35;
+}
+
+.reveal .slide .card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.55em;
+}
+
+.reveal .slide .card {
+  background: #fffaf2;
+  border: 1px solid #e3d2b4;
+  border-radius: 12px;
+  padding: 0.5em 0.55em;
+  box-shadow: 0 3px 10px rgba(18, 32, 39, 0.08);
+}
+
+.reveal .slide .compact-table table {
+  font-size: 0.7em;
+  line-height: 1.22;
+}
+
+.reveal .slide .question-list li {
+  margin-bottom: 0.35em;
+}
+
+.reveal .slide .muted {
+  color: #4f666f;
+  font-size: 0.8em;
+}
+
+.reveal .slide strong {
+  color: #0f3d4d;
+}

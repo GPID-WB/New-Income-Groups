@@ -38,3 +38,7 @@ compound-gpid.local.md
 # Local raw resource attachment; the repository carries a metadata-only record in
 # .cg-docs/research/evidence/excluded-artifact-records/ for corpus-boundary reproducibility.
 resources/income groups.eml
+
+# Quarto presentation build outputs and cache
+presentations/.quarto/
+presentations/output/
