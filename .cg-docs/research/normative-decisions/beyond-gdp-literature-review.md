@@ -8,9 +8,9 @@ last-reviewed: 2026-08-02
 # Normative Decision Register
 
 These decisions govern the framing and composition of the literature review.
-No pending item is treated as resolved by default.
+No item is treated as resolved by default; the sections below record the decisions that have been resolved for this study.
 
-## Pending decisions
+## Resolved study decisions
 
 ### ND-beyond-gdp-literature-review-001
 
@@ -65,10 +65,11 @@ No pending item is treated as resolved by default.
   relevance to the current system.
 - **decided_on:** 2026-08-02
 
-## Workflow decisions requiring confirmation
+## Corpus and transcription governance
 
-These are not normative classifications, but they affect what counts as the
-corpus and what can honestly be called an exact transcription.
+These are procedural decisions rather than normative classifications, but they
+govern what counts as the corpus and what can honestly be called an exact
+transcription.
 
 1. **Corpus:** Process the eight PDFs and one DOCX into Markdown
    transcriptions and source summaries. Inventory the `.webloc` and `.eml` as

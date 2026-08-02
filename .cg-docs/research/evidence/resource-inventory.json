@@ -1,7 +1,8 @@
 {
   "created": "2026-08-02",
   "study": "beyond-gdp-literature-review",
-  "scope": "substantive-sources-plus-excluded-artifacts",
+  "scope": "substantive-sources-plus-excluded-artifact-records",
+  "locator_note": "For PDF-backed claims, claim locators identify derived Markdown lines until authoritative page mapping is completed in the original sources.",
   "substantive_sources": [
     {
       "id": "S001",
@@ -23,8 +24,7 @@
         "Manual quote-anchor checks completed for mapped claims; full page-level word-for-word verification remains pending."
       ],
       "converted_on": "2026-08-02",
-      "page_count": 49,
-      "verification_similarity": 0.0
+      "page_count": 49
     },
     {
       "id": "S002",
@@ -46,8 +46,7 @@
         "Manual quote-anchor checks completed for mapped claims; full page-level word-for-word verification remains pending."
       ],
       "converted_on": "2026-08-02",
-      "page_count": 14,
-      "verification_similarity": 0.0
+      "page_count": 14
     },
     {
       "id": "S003",
@@ -69,8 +68,7 @@
         "Manual quote-anchor checks completed for mapped claims; full page-level word-for-word verification remains pending."
       ],
       "converted_on": "2026-08-02",
-      "page_count": 52,
-      "verification_similarity": 0.0
+      "page_count": 52
     },
     {
       "id": "S004",
@@ -92,8 +90,7 @@
         "Manual quote-anchor checks completed for mapped claims; full page-level word-for-word verification remains pending."
       ],
       "converted_on": "2026-08-02",
-      "page_count": 10,
-      "verification_similarity": 0.0
+      "page_count": 10
     },
     {
       "id": "S005",
@@ -115,8 +112,7 @@
         "Manual quote-anchor checks completed for mapped claims; full page-level word-for-word verification remains pending."
       ],
       "converted_on": "2026-08-02",
-      "page_count": 46,
-      "verification_similarity": 0.0
+      "page_count": 46
     },
     {
       "id": "S006",
@@ -138,8 +134,7 @@
         "Manual quote-anchor checks completed for mapped claims; full page-level word-for-word verification remains pending."
       ],
       "converted_on": "2026-08-02",
-      "page_count": 49,
-      "verification_similarity": 0.5
+      "page_count": 49
     },
     {
       "id": "S007",
@@ -161,8 +156,7 @@
         "Manual quote-anchor checks completed for mapped claims; full page-level word-for-word verification remains pending."
       ],
       "converted_on": "2026-08-02",
-      "page_count": 32,
-      "verification_similarity": 0.0
+      "page_count": 32
     },
     {
       "id": "S008",
@@ -184,8 +178,7 @@
         "Manual quote-anchor checks completed for mapped claims; full page-level word-for-word verification remains pending."
       ],
       "converted_on": "2026-08-02",
-      "page_count": 40,
-      "verification_similarity": 0.0
+      "page_count": 40
     },
     {
       "id": "S009",
@@ -203,17 +196,18 @@
       "verification_status": "exact-with-markup",
       "ocr_used": false,
       "uncertainty_notes": [
-        "markitdown conversion error: 1"
+        "The retained DOCX transcription was manually reconciled against the authoritative source and accepted as exact-with-markup.",
+        "A non-zero intermediate converter exit was observed before the final accepted output was retained."
       ],
       "converted_on": "2026-08-02",
-      "page_count": null,
-      "verification_similarity": 1.0
+      "page_count": null
     }
   ],
   "excluded_artifacts": [
     {
       "filename": "https-::www.un.org:en:beyondGDP.webloc",
       "original_path": "resources/https-::www.un.org:en:beyondGDP.webloc",
+      "version_controlled_original": true,
       "type": "webloc",
       "status": "excluded-non-source",
       "reason": "User instructed to exclude from substantive summaries."
@@ -221,9 +215,12 @@
     {
       "filename": "income groups.eml",
       "original_path": "resources/income groups.eml",
+      "version_controlled_original": false,
+      "repository_record_path": ".cg-docs/research/evidence/excluded-artifact-records/income-groups-email.md",
       "type": "eml",
       "status": "excluded-non-source",
-      "reason": "User instructed to exclude from substantive summaries."
+      "reason": "User instructed to exclude from substantive summaries.",
+      "reproducibility_note": "The raw email remains a local excluded artifact; the repository carries a metadata-only record for corpus-boundary reproducibility."
     }
   ],
   "toolchain": {
