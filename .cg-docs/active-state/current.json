@@ -1,71 +1,58 @@
 {
   "schemaVersion": "compound-gpid-active-state-v1",
-  "updatedAt": "2026-08-02T18:56:01Z",
+  "updatedAt": "2026-08-02T22:17:05Z",
   "workflow": "/cr-work",
-  "status": "handoff",
-  "branch": "research/lit-review-provenance",
-  "plan": ".cg-docs/plans/2026-08-02-evidence-first-literature-review-plan.md",
-  "executionReport": ".cg-docs/work-reports/2026-08-02-cr-work-evidence-first-literature-review.md",
+  "status": "in-review",
+  "branch": "research/milestone-1-framing",
+  "plan": ".cg-docs/plans/2026-08-02-milestone-1-consultation-deck-plan.md",
+  "executionReport": ".cg-docs/work-reports/2026-08-02-cr-work-milestone-1-consultation-deck.md",
   "currentPhase": 4,
   "evidenceStatus": [
     {
       "id": "V1",
-      "status": "passed",
-      "artifact": ".cg-docs/research/evidence/resource-inventory.json"
+      "status": "draft-mapped",
+      "artifact": "presentations/notes/milestone-1-evidence-map.md"
     },
     {
       "id": "V2",
-      "status": "passed",
-      "artifact": ".cg-docs/research/evidence/provenance-ledger.yaml"
+      "status": "generated-local",
+      "artifact": "presentations/milestone-1-consultation.qmd"
     },
     {
       "id": "V3",
-      "status": "passed",
-      "artifact": ".cg-docs/research/evidence/claim-evidence-matrix.yaml"
-    },
-    {
-      "id": "V4",
-      "status": "warning",
-      "artifact": ".cg-docs/research/evidence/qa-checklist.md"
+      "status": "self-check-passed",
+      "artifact": "presentations/notes/milestone-1-qa.md"
     }
   ],
   "unresolvedDecisions": [
-    {
-      "id": "D1",
-      "summary": "Full page-level word-for-word verification remains pending for PDF sources marked partial.",
-      "blocking": false
-    }
+    "Treatment of territories, small states, and fragile-data contexts remains unresolved.",
+    "Consultation outcomes are pending in presentations/notes/milestone-1-decision-log.md."
   ],
   "artifactRefs": [
     {
       "kind": "brainstorm",
-      "path": ".cg-docs/brainstorms/2026-08-02-beyond-gdp-literature-review.md",
+      "path": ".cg-docs/brainstorms/2026-08-02-milestone-1-framing.md",
       "status": "approved"
     },
     {
       "kind": "normative-register",
-      "path": ".cg-docs/research/normative-decisions/beyond-gdp-literature-review.md",
+      "path": ".cg-docs/research/normative-decisions/project-framing-and-colleague-consultation.md",
       "status": "resolved"
     },
     {
       "kind": "plan",
-      "path": ".cg-docs/plans/2026-08-02-evidence-first-literature-review-plan.md",
-      "status": "active"
-    },
-    {
-      "kind": "work-report",
-      "path": ".cg-docs/work-reports/2026-08-02-cr-work-evidence-first-literature-review.md",
+      "path": ".cg-docs/plans/2026-08-02-milestone-1-consultation-deck-plan.md",
       "status": "completed"
     },
     {
-      "kind": "manuscript",
-      "path": ".cg-docs/research/manuscript/beyond-gdp-literature-review.md",
-      "status": "draft"
+      "kind": "work-report",
+      "path": ".cg-docs/work-reports/2026-08-02-cr-work-milestone-1-consultation-deck.md",
+      "status": "completed"
     },
     {
-      "kind": "matrix",
-      "path": ".cg-docs/research/evidence/resource-comparison-matrix.md",
-      "status": "draft"
+      "kind": "deck",
+      "path": "presentations/milestone-1-consultation.qmd",
+      "status": "ready-for-review"
     }
   ],
   "nextCommand": "/cr-review"
