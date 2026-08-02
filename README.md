@@ -1,17 +1,56 @@
-# Task Description
+# New Income Groups
 
-This task recognizes that the current development groups, which are the World Bank's income groups, has some flaws. The three main ones are:
+## Background
 
-1. The origins of the thresholds for the income groups are vague. What determines the treshold that separates a low income country from a low-middle income country?
-2. Income/GDP is not the only thing that matters for development, and there are important differences between countries in the same income group regarding their development profile and challenges. The 'Beyond GDP' initiative is a justification for this line of thinking.
-3. The threshold for high-income countries is too low. 
+The World Bank's income groups are useful for communication and operations, but this project examines three concerns:
 
-This project is to come up with a new approach that solves these issues. 
+- The conceptual basis for the thresholds separating income groups is not sufficiently clear.
+- GNI per capita does not capture important differences in countries' development profiles and challenges.
+- The current high-income threshold may be too low to represent a meaningful development standard.
 
-There are two general approaches to be looked into. 
+## Objective
 
-1. Income group thresholds. This is the approach preferred by the Word document `resources/Thoughts-On-Determining-Thresholds.docx`. Here we seek justification and conceptual foundation for different country classifications. These thresholds should be based on a small set of indicators in addition to GDP that provide a more holistic view of development, but are then mapped back onto a threshold for an income-based measure -- e.g. GNI or GDP per capita. The advantage of this approach is that it uses the simplicity of an income-based measure for the implementation, but has legitimate conceptual grounding for thresholds. The disadvantage of this approach is that it still maps any differences back onto the income space. If income is not highly correlated with all other development outcomes -- and if there is a lot of important heterogeneity between countries at the same income level -- then this approach, while an improvement on arbitrary thresholds, is less useful as a holistic development classification. Moreover, as an agenda for going 'Beyond GDP', there is a serious concern about whether this approach does that. 
-2. Multidimensional development measure. This approach would consider a set of indicators in addition to GDP to construct a multidimensional measure and classification of development. There are a number of potential approach here, including but not limited to clustering analysis, forming an index with a index-based thresholds, having minimums for each individual indicator to determine classification, etc. The advantage of this approach is that it is holistic and genuinely goes beyond GDP. The disadvantage is that it could potentially be more difficult to operationalize (i.e. produce regular, comparable, full coverage classifications for all countries) and that it could be more difficult to explain because it is not as simple. Within this category, there are also many different approaches that could be followed. 
+Develop and compare alternatives that are conceptually defensible, informative about development, and feasible to update regularly. The project will initially examine two possible products rather than assume that either should replace the official income groups.
 
-This project is to investigate these approaches to solving the problem.
-ies. But live in Dubai is pretty good, and they don’t have the consequences of emissions.
+## Two Pathways
+
+### 1. Conceptually grounded income thresholds
+
+Select a small set of development indicators in addition to income, establish a conceptual basis for group boundaries, and map the results back to thresholds for GNI per capita or another income measure.
+
+This preserves the simplicity of an income-based classification, but may still conceal important heterogeneity by expressing multidimensional differences in income terms.
+
+### 2. Multidimensional development classification
+
+Combine income and non-income indicators into a classification that is not reduced to a single income threshold. Candidate methods include:
+
+- clustering analysis;
+- a composite index with explicit thresholds;
+- minimum or bottleneck requirements for individual indicators; and
+- approaches like MPM-, SPI-, or other deprivation-counting approaches.
+
+This pathway better reflects a Beyond GDP objective, but may be harder to explain, operationalize, and maintain with full country coverage.
+
+## Evaluation Criteria
+
+All approaches will be assessed against:
+
+- global country coverage;
+- annual updating;
+- temporal comparability;
+- interpretability and operational usefulness;
+- transparency of normative choices and weights;
+- robustness to indicator and methodological changes; and
+- treatment of missing and low-quality data.
+
+## Initial Evidence Base
+
+The review will begin with the UN High-Level Expert Group on Beyond GDP's 31 indicators, the World Bank Group Corporate Scorecard, the Cost and Affordability of a Healthy Diet, and related frameworks such as the HDI, MPM, and SPI.
+
+Original resources will be retained. Resources and papers will be converted to Markdown with Microsoft's `markitdown` package, with original-to-Markdown mappings and conversion metadata stored in JSON. Each paper will also receive a brief literature summary. The Compound GPID CR research workflow and evidence-provenance practices will guide this work.
+
+## Near-Term Outputs
+
+1. A presentation for colleague discussion covering the problem, both pathways, candidate methods, and key trade-offs.
+2. A machine-readable, provenance-preserving literature and resource base.
+3. A prioritized research design, including an indicator shortlist and methods for empirical testing.
