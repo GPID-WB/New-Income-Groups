@@ -1,0 +1,110 @@
+# Created: 2026-08-02
+sources:
+  - id: S001
+    title: "Counting What Counts: A Compass of Progress for People and Planet"
+    authors: ["UN High-Level Expert Group on Beyond GDP"]
+    year: 2026
+    origin: repo-local
+    original_path: "resources/Beyond-GDP-Report-UN-HLEG.pdf"
+    converted_path: ".cg-docs/research/evidence/converted/S001-beyond-gdp-report-un-hleg.md"
+    conversion_tool: "markitdown@markitdown 0.1.7"
+    sha256: "b22175e40e6d8676cfc15a98d348aab7d5c0dc15a6ea3305e401b37af927df6d"
+    external_flag: false
+    ingested_on: 2026-08-02
+    verification_status: partial
+  - id: S002
+    title: "The Income Lever and the Allocation of Aid"
+    authors: ["Lidia Ceriani", "Paolo Verme"]
+    year: 2014
+    origin: repo-local
+    original_path: "resources/Ceriani and Verme.pdf"
+    converted_path: ".cg-docs/research/evidence/converted/S002-ceriani-and-verme.md"
+    conversion_tool: "markitdown@markitdown 0.1.7"
+    sha256: "7b15532dba9cd9dbf7230133213fb8302a07cade4386541a17d121b0969cb56e"
+    external_flag: false
+    ingested_on: 2026-08-02
+    verification_status: partial
+  - id: S003
+    title: "The World Bank's Classification of Countries by Income"
+    authors: ["Neil Fantom", "Umar Serajuddin"]
+    year: 2016
+    origin: repo-local
+    original_path: "resources/Fantom and Serajuddin.pdf"
+    converted_path: ".cg-docs/research/evidence/converted/S003-fantom-and-serajuddin.md"
+    conversion_tool: "markitdown@markitdown 0.1.7"
+    sha256: "59a3651a6bbe107bb22a139b84bfeedd38cf463d9b86024a99ddaf4ac766482c"
+    external_flag: false
+    ingested_on: 2026-08-02
+    verification_status: partial
+  - id: S004
+    title: "Poor Countries or Poor People? Development Assistance and the New Geography of Global Poverty"
+    authors: ["Ravi Kanbur", "Andy Sumner"]
+    year: 2012
+    origin: repo-local
+    original_path: "resources/Kanbur and Sumner.pdf"
+    converted_path: ".cg-docs/research/evidence/converted/S004-kanbur-and-sumner.md"
+    conversion_tool: "markitdown@markitdown 0.1.7"
+    sha256: "41e43d0b887702a266a0268013985e342961c6387211184c862d6523269211c1"
+    external_flag: false
+    ingested_on: 2026-08-02
+    verification_status: partial
+  - id: S005
+    title: "Classifications of Countries Based on Their Level of Development"
+    authors: ["Lynge Nielsen"]
+    year: 2011
+    origin: repo-local
+    original_path: "resources/Nielsen.pdf"
+    converted_path: ".cg-docs/research/evidence/converted/S005-nielsen.md"
+    conversion_tool: "markitdown@markitdown 0.1.7"
+    sha256: "a9696fb5ec278ea0b60d9737475a164523afdc5fad8b4a7ee88bcc2dd7bcd6bf"
+    external_flag: false
+    ingested_on: 2026-08-02
+    verification_status: partial
+  - id: S006
+    title: "Poverty Convergence Clubs"
+    authors: ["Gustavo A. Marrero", "Angel S. Marrero-Llinares", "Luis Serven"]
+    year: 2022
+    origin: repo-local
+    original_path: "resources/Poverty convergence clubs.pdf"
+    converted_path: ".cg-docs/research/evidence/converted/S006-poverty-convergence-clubs.md"
+    conversion_tool: "markitdown@markitdown 0.1.7"
+    sha256: "917eb279b051e8bc975b7ae3ff171717111f14b88eafda2efe2afcaeb52b234c"
+    external_flag: false
+    ingested_on: 2026-08-02
+    verification_status: partial
+  - id: S007
+    title: "Randomizing Development: Method or Madness?"
+    authors: ["Lant Pritchett"]
+    year: 2019
+    origin: repo-local
+    original_path: "resources/Pritchett.pdf"
+    converted_path: ".cg-docs/research/evidence/converted/S007-pritchett.md"
+    conversion_tool: "markitdown@markitdown 0.1.7"
+    sha256: "3bb772f0b971162a887978bab74229be9abefeeeda65d315378aaa39eb9ca2c7"
+    external_flag: false
+    ingested_on: 2026-08-02
+    verification_status: partial
+  - id: S008
+    title: "Beyond Low and Middle Income Countries"
+    authors: ["Sergio Tezanos Vazquez", "Andy Sumner"]
+    year: 2012
+    origin: repo-local
+    original_path: "resources/Sumner.pdf"
+    converted_path: ".cg-docs/research/evidence/converted/S008-sumner.md"
+    conversion_tool: "markitdown@markitdown 0.1.7"
+    sha256: "8084c8a557557a938b9a53824875d1fcef706511c6ff4ed121eb342d9a37442a"
+    external_flag: false
+    ingested_on: 2026-08-02
+    verification_status: partial
+  - id: S009
+    title: "Some ideas on income classification thresholds"
+    authors: ["Unknown"]
+    year: null
+    origin: repo-local
+    original_path: "resources/Thoughts-On-Determining-Thresholds.docx"
+    converted_path: ".cg-docs/research/evidence/converted/S009-thoughts-on-determining-thresholds.md"
+    conversion_tool: "markitdown@markitdown 0.1.7"
+    sha256: "a322581c40571c5e2cc2dbb836761dc7186c689fcd73159e1112eb8760df3ca3"
+    external_flag: false
+    ingested_on: 2026-08-02
+    verification_status: exact-with-markup

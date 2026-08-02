@@ -1,0 +1,204 @@
+# Created: 2026-08-02
+claims:
+  - id: C001
+    statement: "The UN HLEG source explicitly frames Beyond GDP work around a limited indicator set that complements GDP."
+    type: methodological
+    status: verified
+    evidence:
+      - source_id: S001
+        locator: "line 23"
+        quote: "limited set of country-owned, universally applicable indicators"
+        supports: true
+    verified_by: cr-work-manual-spot-check
+    verified_on: 2026-08-02
+  - id: C002
+    statement: "The HLEG report includes a dashboard-and-headline-indicator structure relevant to practical classification communication."
+    type: methodological
+    status: verified
+    evidence:
+      - source_id: S001
+        locator: "line 649"
+        quote: "Dashboard and Headline Indicators"
+        supports: true
+    verified_by: cr-work-manual-spot-check
+    verified_on: 2026-08-02
+  - id: C003
+    statement: "Ceriani and Verme define an income-lever concept as monetary capacity to reduce domestic poverty."
+    type: methodological
+    status: verified
+    evidence:
+      - source_id: S002
+        locator: "line 23"
+        quote: "develops a concept and a measure of the monetary capacity of a country to reduce its own poverty"
+        supports: true
+    verified_by: cr-work-manual-spot-check
+    verified_on: 2026-08-02
+  - id: C004
+    statement: "Their SSA application reports that observed aid allocations do not align closely with proposed normative rankings."
+    type: empirical
+    status: verified
+    evidence:
+      - source_id: S002
+        locator: "line 92"
+        quote: "allocation of aid to sub-Saharan African countries does not seem to follow closely any of the rankings proposed"
+        supports: true
+    verified_by: cr-work-manual-spot-check
+    verified_on: 2026-08-02
+  - id: C005
+    statement: "Fantom and Serajuddin conclude there is still value in a GNI per capita based grouping approach."
+    type: methodological
+    status: verified
+    evidence:
+      - source_id: S003
+        locator: "line 17"
+        quote: "On balance, there is still value in the current approach, based on gross national income per capita"
+        supports: true
+    verified_by: cr-work-manual-spot-check
+    verified_on: 2026-08-02
+  - id: C006
+    statement: "The same paper proposes methodological adjustments to preserve real threshold values over time."
+    type: methodological
+    status: verified
+    evidence:
+      - source_id: S003
+        locator: "line 18"
+        quote: "proposes adjustments to the methodology that is used to keep the value of the thresholds for each income group constant over time"
+        supports: true
+    verified_by: cr-work-manual-spot-check
+    verified_on: 2026-08-02
+  - id: C007
+    statement: "Kanbur and Sumner document that most global poor now live in middle-income countries."
+    type: empirical
+    status: verified
+    evidence:
+      - source_id: S004
+        locator: "line 8"
+        quote: "mostoftheworld’spoorliveinmiddle-incomecountries"
+        supports: true
+    verified_by: cr-work-manual-spot-check
+    verified_on: 2026-08-02
+  - id: C008
+    statement: "They argue that this new poverty geography challenges aid models anchored mainly on national income class bands."
+    type: methodological
+    status: verified
+    evidence:
+      - source_id: S004
+        locator: "line 15"
+        quote: "national per capita income is a key determinant of the volume and compositionofaidflows"
+        supports: true
+    verified_by: cr-work-manual-spot-check
+    verified_on: 2026-08-02
+  - id: C009
+    statement: "Nielsen finds major international classification systems insufficiently clear in underlying rationale."
+    type: methodological
+    status: verified
+    evidence:
+      - source_id: S005
+        locator: "line 21"
+        quote: "systems are found lacking in clarity with regard to their underlying rationale"
+        supports: true
+    verified_by: cr-work-manual-spot-check
+    verified_on: 2026-08-02
+  - id: C010
+    statement: "Nielsen argues for transparent, data-driven classification methods over ad hoc judgment rules."
+    type: methodological
+    status: verified
+    evidence:
+      - source_id: S005
+        locator: "line 23"
+        quote: "transparent, data-driven methodology is preferable to one based on judgment or ad hoc rules"
+        supports: true
+    verified_by: cr-work-manual-spot-check
+    verified_on: 2026-08-02
+  - id: C011
+    statement: "Marrero et al. reject global absolute poverty convergence and find persistent club dynamics."
+    type: empirical
+    status: verified
+    evidence:
+      - source_id: S006
+        locator: "line 20"
+        quote: "such goal is likely to remain elusive"
+        supports: true
+    verified_by: cr-work-manual-spot-check
+    verified_on: 2026-08-02
+  - id: C012
+    statement: "Their club classification differs from standard per-capita-income country grouping."
+    type: empirical
+    status: verified
+    evidence:
+      - source_id: S006
+        locator: "line 23"
+        quote: "different from standard classifications based on per capita income"
+        supports: true
+    verified_by: cr-work-manual-spot-check
+    verified_on: 2026-08-02
+  - id: C013
+    statement: "Pritchett argues that broad national transformation effects can dominate incremental program gains."
+    type: methodological
+    status: verified
+    evidence:
+      - source_id: S007
+        locator: "line 10"
+        quote: "cross-national evidence shows that the four-fold transformation of national"
+        supports: true
+      - source_id: S007
+        locator: "line 12"
+        quote: "produces gains in poverty and human well-being that are orders of magnitude bigger"
+        supports: true
+    verified_by: cr-work-manual-spot-check
+    verified_on: 2026-08-02
+  - id: C014
+    statement: "He further claims RCT-first prioritization relies on implausible assumptions about comparative impact."
+    type: methodological
+    status: verified
+    evidence:
+      - source_id: S007
+        locator: "line 15"
+        quote: "implausibly low likelihood that non-RCT research"
+        supports: true
+    verified_by: cr-work-manual-spot-check
+    verified_on: 2026-08-02
+  - id: C015
+    statement: "Tezanos and Sumner propose five developing-country clusters using multidimensional indicators."
+    type: methodological
+    status: verified
+    evidence:
+      - source_id: S008
+        locator: "line 61"
+        quote: "We use a cluster analysis to identify five types of developing countries"
+        supports: true
+    verified_by: cr-work-manual-spot-check
+    verified_on: 2026-08-02
+  - id: C016
+    statement: "Their taxonomy differs from conventional GNI per capita income classes."
+    type: methodological
+    status: verified
+    evidence:
+      - source_id: S008
+        locator: "line 67"
+        quote: "development taxonomy differs notably from the usual income classification of GNI"
+        supports: true
+    verified_by: cr-work-manual-spot-check
+    verified_on: 2026-08-02
+  - id: C017
+    statement: "The internal threshold note flags weak conceptual grounding of current threshold origins."
+    type: methodological
+    status: verified
+    evidence:
+      - source_id: S009
+        locator: "line 5"
+        quote: "Provide a conceptual foundation for the thresholds being used. The origins of current thresholds are vague."
+        supports: true
+    verified_by: cr-work-manual-spot-check
+    verified_on: 2026-08-02
+  - id: C018
+    statement: "The same note recommends a hybrid threshold approach linking income cutoffs to non-income achievements."
+    type: methodological
+    status: verified
+    evidence:
+      - source_id: S009
+        locator: "line 12"
+        quote: "We suggest we follow the hybrid approach"
+        supports: true
+    verified_by: cr-work-manual-spot-check
+    verified_on: 2026-08-02

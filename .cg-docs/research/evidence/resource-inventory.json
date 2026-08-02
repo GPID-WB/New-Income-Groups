@@ -1,0 +1,234 @@
+{
+  "created": "2026-08-02",
+  "study": "beyond-gdp-literature-review",
+  "scope": "substantive-sources-plus-excluded-artifacts",
+  "substantive_sources": [
+    {
+      "id": "S001",
+      "filename": "Beyond-GDP-Report-UN-HLEG.pdf",
+      "type": "pdf",
+      "origin": "repo-local",
+      "original_path": "resources/Beyond-GDP-Report-UN-HLEG.pdf",
+      "sha256": "b22175e40e6d8676cfc15a98d348aab7d5c0dc15a6ea3305e401b37af927df6d",
+      "conversion_tool": "markitdown@markitdown 0.1.7",
+      "conversion_version": "markitdown 0.1.7",
+      "converted_path": ".cg-docs/research/evidence/converted/S001-beyond-gdp-report-un-hleg.md",
+      "summary_path": ".cg-docs/research/evidence/summaries/S001-beyond-gdp-report-un-hleg-summary.md",
+      "ingested_on": "2026-08-02",
+      "conversion_status": "converted",
+      "verification_status": "partial",
+      "ocr_used": false,
+      "uncertainty_notes": [
+        "Page boundaries unavailable from converter output; locator verification requires manual page mapping.",
+        "Manual quote-anchor checks completed for mapped claims; full page-level word-for-word verification remains pending."
+      ],
+      "converted_on": "2026-08-02",
+      "page_count": 49,
+      "verification_similarity": 0.0
+    },
+    {
+      "id": "S002",
+      "filename": "Ceriani and Verme.pdf",
+      "type": "pdf",
+      "origin": "repo-local",
+      "original_path": "resources/Ceriani and Verme.pdf",
+      "sha256": "7b15532dba9cd9dbf7230133213fb8302a07cade4386541a17d121b0969cb56e",
+      "conversion_tool": "markitdown@markitdown 0.1.7",
+      "conversion_version": "markitdown 0.1.7",
+      "converted_path": ".cg-docs/research/evidence/converted/S002-ceriani-and-verme.md",
+      "summary_path": ".cg-docs/research/evidence/summaries/S002-ceriani-and-verme-summary.md",
+      "ingested_on": "2026-08-02",
+      "conversion_status": "converted",
+      "verification_status": "partial",
+      "ocr_used": false,
+      "uncertainty_notes": [
+        "Page boundaries unavailable from converter output; locator verification requires manual page mapping.",
+        "Manual quote-anchor checks completed for mapped claims; full page-level word-for-word verification remains pending."
+      ],
+      "converted_on": "2026-08-02",
+      "page_count": 14,
+      "verification_similarity": 0.0
+    },
+    {
+      "id": "S003",
+      "filename": "Fantom and Serajuddin.pdf",
+      "type": "pdf",
+      "origin": "repo-local",
+      "original_path": "resources/Fantom and Serajuddin.pdf",
+      "sha256": "59a3651a6bbe107bb22a139b84bfeedd38cf463d9b86024a99ddaf4ac766482c",
+      "conversion_tool": "markitdown@markitdown 0.1.7",
+      "conversion_version": "markitdown 0.1.7",
+      "converted_path": ".cg-docs/research/evidence/converted/S003-fantom-and-serajuddin.md",
+      "summary_path": ".cg-docs/research/evidence/summaries/S003-fantom-and-serajuddin-summary.md",
+      "ingested_on": "2026-08-02",
+      "conversion_status": "converted",
+      "verification_status": "partial",
+      "ocr_used": false,
+      "uncertainty_notes": [
+        "Page boundaries unavailable from converter output; locator verification requires manual page mapping.",
+        "Manual quote-anchor checks completed for mapped claims; full page-level word-for-word verification remains pending."
+      ],
+      "converted_on": "2026-08-02",
+      "page_count": 52,
+      "verification_similarity": 0.0
+    },
+    {
+      "id": "S004",
+      "filename": "Kanbur and Sumner.pdf",
+      "type": "pdf",
+      "origin": "repo-local",
+      "original_path": "resources/Kanbur and Sumner.pdf",
+      "sha256": "41e43d0b887702a266a0268013985e342961c6387211184c862d6523269211c1",
+      "conversion_tool": "markitdown@markitdown 0.1.7",
+      "conversion_version": "markitdown 0.1.7",
+      "converted_path": ".cg-docs/research/evidence/converted/S004-kanbur-and-sumner.md",
+      "summary_path": ".cg-docs/research/evidence/summaries/S004-kanbur-and-sumner-summary.md",
+      "ingested_on": "2026-08-02",
+      "conversion_status": "converted",
+      "verification_status": "partial",
+      "ocr_used": false,
+      "uncertainty_notes": [
+        "Page boundaries unavailable from converter output; locator verification requires manual page mapping.",
+        "Manual quote-anchor checks completed for mapped claims; full page-level word-for-word verification remains pending."
+      ],
+      "converted_on": "2026-08-02",
+      "page_count": 10,
+      "verification_similarity": 0.0
+    },
+    {
+      "id": "S005",
+      "filename": "Nielsen.pdf",
+      "type": "pdf",
+      "origin": "repo-local",
+      "original_path": "resources/Nielsen.pdf",
+      "sha256": "a9696fb5ec278ea0b60d9737475a164523afdc5fad8b4a7ee88bcc2dd7bcd6bf",
+      "conversion_tool": "markitdown@markitdown 0.1.7",
+      "conversion_version": "markitdown 0.1.7",
+      "converted_path": ".cg-docs/research/evidence/converted/S005-nielsen.md",
+      "summary_path": ".cg-docs/research/evidence/summaries/S005-nielsen-summary.md",
+      "ingested_on": "2026-08-02",
+      "conversion_status": "converted",
+      "verification_status": "partial",
+      "ocr_used": false,
+      "uncertainty_notes": [
+        "Page boundaries unavailable from converter output; locator verification requires manual page mapping.",
+        "Manual quote-anchor checks completed for mapped claims; full page-level word-for-word verification remains pending."
+      ],
+      "converted_on": "2026-08-02",
+      "page_count": 46,
+      "verification_similarity": 0.0
+    },
+    {
+      "id": "S006",
+      "filename": "Poverty convergence clubs.pdf",
+      "type": "pdf",
+      "origin": "repo-local",
+      "original_path": "resources/Poverty convergence clubs.pdf",
+      "sha256": "917eb279b051e8bc975b7ae3ff171717111f14b88eafda2efe2afcaeb52b234c",
+      "conversion_tool": "markitdown@markitdown 0.1.7",
+      "conversion_version": "markitdown 0.1.7",
+      "converted_path": ".cg-docs/research/evidence/converted/S006-poverty-convergence-clubs.md",
+      "summary_path": ".cg-docs/research/evidence/summaries/S006-poverty-convergence-clubs-summary.md",
+      "ingested_on": "2026-08-02",
+      "conversion_status": "converted",
+      "verification_status": "partial",
+      "ocr_used": false,
+      "uncertainty_notes": [
+        "Page boundaries unavailable from converter output; locator verification requires manual page mapping.",
+        "Manual quote-anchor checks completed for mapped claims; full page-level word-for-word verification remains pending."
+      ],
+      "converted_on": "2026-08-02",
+      "page_count": 49,
+      "verification_similarity": 0.5
+    },
+    {
+      "id": "S007",
+      "filename": "Pritchett.pdf",
+      "type": "pdf",
+      "origin": "repo-local",
+      "original_path": "resources/Pritchett.pdf",
+      "sha256": "3bb772f0b971162a887978bab74229be9abefeeeda65d315378aaa39eb9ca2c7",
+      "conversion_tool": "markitdown@markitdown 0.1.7",
+      "conversion_version": "markitdown 0.1.7",
+      "converted_path": ".cg-docs/research/evidence/converted/S007-pritchett.md",
+      "summary_path": ".cg-docs/research/evidence/summaries/S007-pritchett-summary.md",
+      "ingested_on": "2026-08-02",
+      "conversion_status": "converted",
+      "verification_status": "partial",
+      "ocr_used": false,
+      "uncertainty_notes": [
+        "Page boundaries unavailable from converter output; locator verification requires manual page mapping.",
+        "Manual quote-anchor checks completed for mapped claims; full page-level word-for-word verification remains pending."
+      ],
+      "converted_on": "2026-08-02",
+      "page_count": 32,
+      "verification_similarity": 0.0
+    },
+    {
+      "id": "S008",
+      "filename": "Sumner.pdf",
+      "type": "pdf",
+      "origin": "repo-local",
+      "original_path": "resources/Sumner.pdf",
+      "sha256": "8084c8a557557a938b9a53824875d1fcef706511c6ff4ed121eb342d9a37442a",
+      "conversion_tool": "markitdown@markitdown 0.1.7",
+      "conversion_version": "markitdown 0.1.7",
+      "converted_path": ".cg-docs/research/evidence/converted/S008-sumner.md",
+      "summary_path": ".cg-docs/research/evidence/summaries/S008-sumner-summary.md",
+      "ingested_on": "2026-08-02",
+      "conversion_status": "converted",
+      "verification_status": "partial",
+      "ocr_used": false,
+      "uncertainty_notes": [
+        "Page boundaries unavailable from converter output; locator verification requires manual page mapping.",
+        "Manual quote-anchor checks completed for mapped claims; full page-level word-for-word verification remains pending."
+      ],
+      "converted_on": "2026-08-02",
+      "page_count": 40,
+      "verification_similarity": 0.0
+    },
+    {
+      "id": "S009",
+      "filename": "Thoughts-On-Determining-Thresholds.docx",
+      "type": "docx",
+      "origin": "repo-local",
+      "original_path": "resources/Thoughts-On-Determining-Thresholds.docx",
+      "sha256": "a322581c40571c5e2cc2dbb836761dc7186c689fcd73159e1112eb8760df3ca3",
+      "conversion_tool": "markitdown@markitdown 0.1.7",
+      "conversion_version": "markitdown 0.1.7",
+      "converted_path": ".cg-docs/research/evidence/converted/S009-thoughts-on-determining-thresholds.md",
+      "summary_path": ".cg-docs/research/evidence/summaries/S009-thoughts-on-determining-thresholds-summary.md",
+      "ingested_on": "2026-08-02",
+      "conversion_status": "converted",
+      "verification_status": "exact-with-markup",
+      "ocr_used": false,
+      "uncertainty_notes": [
+        "markitdown conversion error: 1"
+      ],
+      "converted_on": "2026-08-02",
+      "page_count": null,
+      "verification_similarity": 1.0
+    }
+  ],
+  "excluded_artifacts": [
+    {
+      "filename": "https-::www.un.org:en:beyondGDP.webloc",
+      "original_path": "resources/https-::www.un.org:en:beyondGDP.webloc",
+      "type": "webloc",
+      "status": "excluded-non-source",
+      "reason": "User instructed to exclude from substantive summaries."
+    },
+    {
+      "filename": "income groups.eml",
+      "original_path": "resources/income groups.eml",
+      "type": "eml",
+      "status": "excluded-non-source",
+      "reason": "User instructed to exclude from substantive summaries."
+    }
+  ],
+  "toolchain": {
+    "converter": "markitdown@markitdown 0.1.7",
+    "converted_on": "2026-08-02",
+    "notes": "Originals authoritative; converted markdown is indexing artifact only."
+  }
+}
