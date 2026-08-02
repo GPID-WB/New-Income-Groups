@@ -37,6 +37,12 @@
           "title": "Colleague discussion materials and priority-setting questions",
           "status": "unstarted",
           "plan": null
+        },
+        {
+          "id": "document-project-scope-and-roadmap-in-readme",
+          "title": "Document project scope and roadmap in README",
+          "status": "done",
+          "plan": null
         }
       ]
     },

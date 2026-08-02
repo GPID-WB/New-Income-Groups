@@ -12,6 +12,12 @@ The World Bank's income groups are useful for communication and operations, but 
 
 Develop and compare alternatives that are conceptually defensible, informative about development, and feasible to update regularly. The project will initially examine two possible products rather than assume that either should replace the official income groups.
 
+## Current Roadmap
+
+1. Prepare a presentation for colleague consultation.
+2. Build a machine-readable, provenance-preserving literature base.
+3. Use the evidence and feedback to prioritize the research design.
+
 ## Two Pathways
 
 ### 1. Conceptually grounded income thresholds
