@@ -3,169 +3,277 @@ title: "New Income Groups"
 subtitle: "Milestone 1 colleague consultation"
 author: "GPID Team"
 date: "2026-08-02"
+format:
+  revealjs:
+    theme: [default, styles.scss]
 ---
 
-## Why this meeting
+## Why this meeting {.opening-slide}
 
 <div class="lead">
-We are testing two serious pathways for improving country classification and we
+We are considering two serious approaches for improving country classification and we
 want practical feedback on what to prioritize next.
 </div>
 
-- Today is a structured discussion, not a forced final decision.
-- We will compare pathways, methods, and evidence needs.
+<div class="opening-grid">
+  <div class="opening-point"><span class="point-label">Today</span>A structured discussion, not a forced final decision.</div>
+  <div class="opening-point"><span class="point-label">Our lens</span>Approaches, methods, and evidence needs.</div>
+</div>
 
 ::: {.notes}
 Set the tone: decision-structuring session. Mention that parallel or hybrid
 next steps are explicitly allowed.
 :::
 
-## Why revisit income groups now?
+## Revisiting development classifications {.context-slide}
 
-- The current system is useful for communication and operations.
-- But three concerns keep shaping the project's diagnosis and internal discussion.
-- If left unresolved, they can limit how informative group labels are.
+<div class="context-stack">
+  <div class="context-item"><span class="point-label">Current WBG Income groups</span>The current approach is useful for communication and operations.</div>
+  <div class="context-item"><span class="point-label">Shortcomings and concerns</span>Three shortcomings of the income groups as development classifications</div>
+  <div class="context-item context-item--accent"><span class="point-label">Revisit</span>Looking to make classifications relevant but simple.</div>
+</div>
 
 ::: {.notes}
 Anchor in continuity first to avoid framing this as "replace everything".
 :::
 
-## The three concerns
+## The three concerns {.concern-slide}
 
 <div class="card-grid">
-  <div class="card">
-    <strong>Threshold logic</strong><br>
-    The conceptual basis for boundaries is not transparent enough.
-  </div>
-  <div class="card">
-    <strong>Income-only lens</strong><br>
-    Income misses major development differences across countries.
-  </div>
-  <div class="card">
-    <strong>High-income line</strong><br>
-    The current line may be too low to represent a strong development standard.
-  </div>
+  <div class="card"><span class="card-index">01</span><strong>Group thresholds</strong><br>What is the conceptual basis for the threshold separating income groups?</div>
+  <div class="card"><span class="card-index">02</span><strong>Income focus</strong><br>Income misses major development differences across countries. There is a need to go Beyond GDP.</div>
+  <div class="card"><span class="card-index">03</span><strong>High-income</strong><br>The current threshold may be too low to represent a strong development standard.</div>
 </div>
 
 ::: {.notes}
 Keep all three co-equal per ND-project-framing-and-colleague-consultation-004.
 :::
 
-## What a better system should achieve
+## What a better system should achieve {.criteria-slide}
 
-- Clear and defensible concept behind group boundaries
-- Easy to explain and operationally useful
-- Global coverage and regular update feasibility
-- Temporal comparability across years
-- Robustness to indicator and method changes
-- Explicit handling of data availability and data quality
+<div class="criteria-grid">
+  <div class="criteria-item"><span class="criteria-number">01</span>Beyond GDP: should not only be income-based</div>
+  <div class="criteria-item"><span class="criteria-number">01</span>Clear conceptual basis behind group boundaries</div>
+  <div class="criteria-item"><span class="criteria-number">02</span>Easy to explain and operationally useful</div>
+  <div class="criteria-item"><span class="criteria-number">03</span>Global coverage and regular update feasibility</div>
+  <div class="criteria-item"><span class="criteria-number">04</span>Temporal comparability across years</div>
+  <div class="criteria-item"><span class="criteria-number">05</span>Robustness to indicator and method changes</div>
+  <div class="criteria-item"><span class="criteria-number">06</span>Explicit handling of data availability and data quality</div>
+</div>
 
 ::: {.notes}
 These are design considerations, not hard filters at this stage.
 :::
 
-## Pathway 1 keeps continuity but changes the logic behind thresholds
+## Approach 1: Re-ground income thresholds in development outcomes {.approach-slide .approach-one}
 
-- Keep an income-based backbone so the final output remains familiar.
-- Ask a small set of development indicators to explain why boundaries should
-  sit where they do.
-- Test whether better threshold logic can improve the current architecture
-  without replacing it.
+<div class="approach-points">
+  <div class="approach-point"><span class="point-label">Output</span>Retain an income-group classification, with boundaries expressed in GNI per capita or another selected income measure.</div>
+  <div class="approach-point"><span class="point-label">Development basis</span>Select a limited set of outcomes that give the boundaries substantive meaning, such as health, education, poverty, safety, or environmental conditions.</div>
+  <div class="approach-point"><span class="point-label">Core trade-off</span>Improve the rationale for familiar income thresholds while accepting that a single income scale still compresses multidimensional differences.</div>
+</div>
 
 ::: {.notes}
 Baseline remains current World Bank income groups per ND-001.
 :::
 
-## Two ways to test Pathway 1 first
+## Approach 1 in practice: from indicators to income thresholds {.methods-slide .approach-one}
 
-- **Anchor-based calibration**
-  - Plain-language test: can a small anchor set justify threshold shifts?
-  - Evidence needed next: anchor rule, sensitivity checks, and stability over
-    time
-- **Score-to-threshold mapping**
-  - Plain-language test: can a transparent development score map back to
-    usable income thresholds?
-  - Evidence needed next: weighting rule, cutoff governance, and an
-    interpretation check
-
-## Pathway 2 would classify development more directly
-
-- Combine income and non-income indicators directly.
-- Do not force all differences back into one income cutoff.
-- Test whether the added richness is worth the added complexity.
-
-## Three ways to test Pathway 2 first
-
-- **Cluster-based typology**
-  - Plain-language test: do the resulting groups look stable and interpretable?
-  - Evidence needed next: stability checks and clear narratives for each group
-- **Composite index with bands**
-  - Plain-language test: does a summary score stay understandable without
-    hiding too much?
-  - Evidence needed next: weighting sensitivity, cutoff sensitivity, and a
-    missing-data rule
-- **Bottleneck rule**
-  - Plain-language test: do minimum standards reveal weak links in a useful
-    way?
-  - Evidence needed next: threshold rules, exception handling, and a
-    missing-data rule
-
-## How we should compare the pathways at this stage
-
-<div class="muted">
-This is a discussion rubric, not a scorecard.
+<div class="method-grid method-grid--four">
+  <article class="method-card"><span class="method-number">01</span><h3>Define the candidate set</h3><p>Start with income and a broader pool of development outcomes. The HLEG dashboard provides examples such as healthy life expectancy, educational attainment, safety, poverty, institutional quality, environmental quality, etc.</p></article>
+  <article class="method-card"><span class="method-number">02</span><h3>Screen and select indicators</h3><p>Use conceptual relevance, coverage, frequency, and data quality alongside the literature. Machine-learning methods can screen predictive associations with the chosen national-accounts measure, but association is neither a causal claim nor a normative threshold rule.</p></article>
+  <article class="method-card"><span class="method-number">03</span><h3>Estimate the income-outcome relationship</h3><p>After harmonizing definitions and coverage, examine nonlinearities and levels in cross-country and intertemporal data. If indicators are combined, pre-specify normalization, weights, aggregation, compensability (i.e. can strengths offset weaknesses), etc..</p></article>
+  <article class="method-card"><span class="method-number">04</span><h3>Map, stress-test, and update</h3><p>Translate the evidence into income cutoffs, then check sensitivity to indicators, weights, deflators, country coverage, and historical vintages. Publish the update rule and keep the classification distinct from the official series.</p></article>
 </div>
 
+## Approach 2: Classify development across dimensions {.approach-slide .approach-two}
+
+<div class="approach-points">
+  <div class="approach-point"><span class="point-label">What it does</span>Combine income and non-income indicators into country profiles, scores, or minimum-standard classifications rather than one income cutoff.</div>
+  <div class="approach-point"><span class="point-label">Advantage</span>Show meaningful differences in development profiles that can be hidden when countries are ranked only by average income.</div>
+  <div class="approach-point"><span class="point-label">Cost</span>Make choices about dimensions, normalization, weights, thresholds, missing data, and communication that are more demanding to govern and update.</div>
+</div>
+
+## Approach 2: three ways to construct the classification {.methods-slide .approach-two}
+
+<div class="method-grid method-grid--three">
+  <article class="method-card"><span class="method-number">01</span><h3>Cluster-based typology</h3><p>Standardize selected indicators, choose <em>k</em> using substantive and validity evidence, and group countries by multidimensional similarity. Report silhouette or gap statistics, resampling stability, etc. before interpreting profiles or comparing years.</p></article>
+  <article class="method-card"><span class="method-number">02</span><h3>Composite index with bands</h3><p>Normalize indicators, disclose weights, choose aggregation approach, and state whether dimensions are compensable. Aggregate into a score and assign bands, then stress-test weights, cutoffs, and missing-data rules.</p></article>
+  <article class="method-card"><span class="method-number">03</span><h3>Minimum standards or bottlenecks</h3><p>Set indicator-specific cutoffs and define how many dimensions must meet them, or how many shortfalls trigger classification. This makes weak links visible, but requires explicit exceptions and treatment of missing indicators.</p></article>
+</div>
+
+## How we should compare the approaches at this stage {.comparison-slide}
+
+<div class="muted">This is a discussion rubric, not a scorecard.</div>
+
 ::: {.compact-table}
-| Consideration | What we would ask of Pathway 1 | What we would ask of Pathway 2 |
+| Consideration | What we would ask of Approach 1 | What we would ask of Approach 2 |
 |---|---|---|
 | Interpretability | Can colleagues explain the threshold logic simply? | Can the profiles be described without heavy technical translation? |
-| Conceptual coverage | Does the anchor set capture the development distinctions we care about? | Do the chosen dimensions reflect meaningful differences, not just more variables? |
+| Conceptual coverage | Do the selected outcomes give the income thresholds a defensible development interpretation? | Do the chosen dimensions reflect meaningful differences, not just more variables? |
 | Updating routine | Can the required indicators be updated regularly? | Can the same profile logic be maintained as data vintages change? |
 | Time comparability | Would reclassification over time be interpretable? | Can group changes be separated from data and method revisions? |
-| Data quality handling | How sensitive is the approach to missing or noisy indicators? | What happens when one key dimension is weakly measured? |
-| Transparency burden | Can we explain the normative choices clearly? | Can we defend weighting, clustering, or threshold rules clearly? |
+| Data quality handling | How sensitive is the threshold story to missing or noisy indicators? | What happens when one key dimension is weakly measured? |
+| Transparency burden | Can we explain indicator selection and threshold governance clearly? | Can we defend weighting, clustering, or minimum-standard rules clearly? |
 :::
 
-## What the literature review still needs to settle
+## S001 | Beyond GDP: a bounded dashboard, not a single replacement index {.source-slide .source-overview}
 
-- Does the evidence favor reforming the income architecture, replacing it, or
-  testing both in parallel first?
-- Which method families look most credible once source verification is
-  complete?
-- Where do the biggest evidence gaps remain on coverage, comparability, and
-  data quality?
+<div class="source-meta">Independent High-Level Expert Group on Beyond GDP · <em>Counting What Counts</em> · 2026 · source ID S001</div>
+
+<div class="source-brief-grid">
+  <div class="source-brief"><span class="point-label">Contribution</span>Proposes a limited set of country-owned, universally applicable indicators that complement GDP rather than collapsing progress into one replacement measure.</div>
+  <div class="source-brief"><span class="point-label">Architecture</span>Organizes the dashboard around foundational principles, current well-being, equity and inclusion, and sustainability and resilience.</div>
+  <div class="source-brief"><span class="point-label">Relevance here</span>Provides a candidate pool for Approach 1 and an organizing frame for Approach 2. It does not itself provide a country-classification threshold rule.</div>
+</div>
+
+<div class="muted">The source-level synthesis is provisional: the converted text has been spot-checked, but authoritative page mapping is incomplete.</div>
+
+::: {.notes}
+Use S001 as a framework and indicator pool, not as evidence that the project should adopt all 31 indicators or a single aggregate index.
+:::
+
+## S001 | The 31 proposed indicators: principles and current well-being {.indicator-slide}
+
+<div class="source-meta">Candidate dashboard indicators, grouped as in Table 1 of S001</div>
+
+<div class="indicator-grid">
+  <div class="indicator-group"><h3>Foundational principles (5)</h3><ol><li>Conflict-related deaths per 100,000 population</li><li>Population reporting discrimination or harassment</li><li>Intimate-partner physical or sexual violence</li><li>Total and per-capita greenhouse-gas emissions</li><li>Biodiversity intactness index</li></ol></div>
+  <div class="indicator-group"><h3>Current well-being (14)</h3><ol><li>Household disposable income per capita</li><li>Composite labour-underutilization rate</li><li>Time spent on unpaid domestic and care work</li><li>Healthy life expectancy at birth</li><li>Low-birthweight babies</li><li>Minimum proficiency in reading and mathematics</li><li>Information and communications technology skills</li><li>Intentional homicides per 100,000 population</li><li>Feeling safe walking alone after dark</li><li>Life satisfaction</li><li>Loneliness reported “a lot” yesterday</li><li>Satisfaction with the last public-service experience</li><li>Annual mean fine particulate matter in cities</li><li>Safely managed drinking-water services</li></ol></div>
+</div>
+
+## S001 | The 31 proposed indicators: equity and sustainability {.indicator-slide}
+
+<div class="source-meta">Candidate dashboard indicators, grouped as in Table 1 of S001</div>
+
+<div class="indicator-grid">
+  <div class="indicator-group"><h3>Equity and inclusion (6)</h3><ol><li>Wealth share of the richest 1%</li><li>Gini index</li><li>Poverty headcount at a baseline societal poverty line</li><li>Women’s average hourly earnings as a proportion of men’s</li><li>Rural population within 2 km of an all-season road</li><li>Multidimensional poverty index</li></ol></div>
+  <div class="indicator-group"><h3>Sustainability and resilience (6)</h3><ol><li>Net produced capital stock</li><li>Youth not in education, employment, or training</li><li>Potential years of life lost, all causes</li><li>People who say most people can be trusted</li><li>Confidence in the civil services</li><li>Environmental assets using SEEA and ecosystem accounting approaches</li></ol></div>
+</div>
+
+<div class="muted">The dashboard is an indicator architecture. Selecting a project-specific subset, aggregation rule, or classification threshold remains an open design decision.</div>
+
+## S002 | Ceriani and Verme: income as poverty-reduction capacity {.source-slide}
+
+<div class="source-meta">Lidia Ceriani and Paolo Verme · <em>The Income Lever and the Allocation of Aid</em> · 2014 · source ID S002</div>
+
+<div class="source-brief-grid">
+  <div class="source-brief"><span class="point-label">Contribution</span>Introduces the “income lever”: a country’s monetary capacity to reduce its own poverty.</div>
+  <div class="source-brief"><span class="point-label">Implication</span>Average income and poverty-reduction capacity are related but not interchangeable; distribution and normative choices matter.</div>
+  <div class="source-brief"><span class="point-label">Use in this project</span>Inform Approach 1 threshold interpretation and require poverty or distributional diagnostics alongside class movement.</div>
+</div>
+
+## S003 | Fantom and Serajuddin: preserve GNI, improve maintenance {.source-slide}
+
+<div class="source-meta">Neil Fantom and Umar Serajuddin · <em>The World Bank’s Classification of Countries by Income</em> · 2016 · source ID S003</div>
+
+<div class="source-brief-grid">
+  <div class="source-brief"><span class="point-label">Contribution</span>Argues that there remains value in a GNI-per-capita classification for operational communication.</div>
+  <div class="source-brief"><span class="point-label">Implication</span>Reform can focus on the maintenance mechanics and real meaning of thresholds rather than discarding the income backbone.</div>
+  <div class="source-brief"><span class="point-label">Use in this project</span>Provides the continuity case for Approach 1 and a benchmark for update and comparability decisions.</div>
+</div>
+
+## S004 | Kanbur and Sumner: income class is not poverty status {.source-slide}
+
+<div class="source-meta">Ravi Kanbur and Andy Sumner · <em>Poor Countries or Poor People?</em> · 2012 · source ID S004</div>
+
+<div class="source-brief-grid">
+  <div class="source-brief"><span class="point-label">Contribution</span>Shows why the location of poor people can diverge from the location of poor countries as more poverty is concentrated in middle-income countries.</div>
+  <div class="source-brief"><span class="point-label">Implication</span>Crossing an income threshold should not be interpreted as resolving poverty or policy need.</div>
+  <div class="source-brief"><span class="point-label">Use in this project</span>Motivates poverty-aware diagnostics for both approaches and guards against over-reading class labels.</div>
+</div>
+
+## S005 | Nielsen: classification needs explicit rationale {.source-slide}
+
+<div class="source-meta">Lynge Nielsen · <em>Classifications of Countries Based on Their Level of Development</em> · 2011 · source ID S005</div>
+
+<div class="source-brief-grid">
+  <div class="source-brief"><span class="point-label">Contribution</span>Finds that major classification systems are often unclear about their underlying rationale.</div>
+  <div class="source-brief"><span class="point-label">Implication</span>Transparent, data-driven rules are preferable to thresholds that depend on undocumented judgment.</div>
+  <div class="source-brief"><span class="point-label">Use in this project</span>Sets a governance requirement for indicator selection, cutoff construction, and annual revision under both approaches.</div>
+</div>
+
+## S006 | Marrero et al.: poverty clubs can diverge from income classes {.source-slide}
+
+<div class="source-meta">Gustavo A. Marrero, Angel S. Marrero-Llinares, and Luis Serven · <em>Poverty Convergence Clubs</em> · 2022 · source ID S006</div>
+
+<div class="source-brief-grid">
+  <div class="source-brief"><span class="point-label">Contribution</span>Uses a club-convergence framework to identify groups following different long-run poverty dynamics.</div>
+  <div class="source-brief"><span class="point-label">Implication</span>Meaningful country groupings can differ from static per-capita-income classes and may require a time dimension.</div>
+  <div class="source-brief"><span class="point-label">Use in this project</span>Provides a methodological precedent for Approach 2, while requiring sensitivity to period, data, and model choices.</div>
+</div>
+
+## S007 | Pritchett: keep national transformation at the center {.source-slide}
+
+<div class="source-meta">Lant Pritchett · <em>Randomizing Development: Method or Madness?</em> · 2019 · source ID S007</div>
+
+<div class="source-brief-grid">
+  <div class="source-brief"><span class="point-label">Contribution</span>Argues that broad national transformations can matter more for long-run poverty and welfare than isolated program effects.</div>
+  <div class="source-brief"><span class="point-label">Implication</span>A classification should be judged by whether it remains relevant to broad development dynamics, not only by technical elegance.</div>
+  <div class="source-brief"><span class="point-label">Use in this project</span>Provides a framing check for indicator selection under both approaches; it is not a classification method itself.</div>
+</div>
+
+## S008 | Tezanos and Sumner: multidimensional clusters differ from GNI classes {.source-slide}
+
+<div class="source-meta">Sergio Tezanos Vazquez and Andy Sumner · <em>Beyond Low and Middle Income Countries</em> · 2012 · source ID S008</div>
+
+<div class="source-brief-grid">
+  <div class="source-brief"><span class="point-label">Contribution</span>Uses multidimensional indicators to identify five types of developing countries.</div>
+  <div class="source-brief"><span class="point-label">Implication</span>The resulting taxonomy differs notably from conventional GNI-per-capita classes, demonstrating the heterogeneity hidden by income alone.</div>
+  <div class="source-brief"><span class="point-label">Use in this project</span>Provides a direct precedent for cluster-based Approach 2 work, with sensitivity to variables and period choice.</div>
+</div>
+
+## S009 | Internal threshold note: a practical hybrid workflow {.source-slide}
+
+<div class="source-meta"><em>Some ideas on income classification thresholds</em> · internal methodological input · source ID S009</div>
+
+<div class="source-brief-grid">
+  <div class="source-brief"><span class="point-label">Diagnosis</span>Current thresholds need a clearer conceptual foundation, and the high-income line may be too low.</div>
+  <div class="source-brief"><span class="point-label">Proposed logic</span>Link income cutoffs to non-income achievements while retaining a parsimonious, updateable income classification.</div>
+  <div class="source-brief"><span class="point-label">Practical workflow</span>Choose the income measure and deflator; inspect distributions; use machine learning and literature to screen predictors; study breakpoints; consolidate thresholds; and document annual updates.</div>
+</div>
+
+<div class="muted">S009 is an internal project input, not a peer-reviewed source; its role is to translate the threshold question into an implementable workflow.</div>
+
+## What the evidence base still needs to settle {.literature-slide}
+
+<div class="question-grid">
+  <div class="question-card"><span class="card-index">01</span>Does the evidence favor reforming the income architecture, replacing it, or developing both approaches in parallel first?</div>
+  <div class="question-card"><span class="card-index">02</span>Which indicator and method choices remain credible once source verification and data checks are complete?</div>
+  <div class="question-card"><span class="card-index">03</span>Where do the largest gaps remain on coverage, comparability, data quality, and interpretation?</div>
+</div>
 
 <div class="muted">
-Current synthesis is still provisional and stays in speaking notes until the
-source verification pass is complete.
+Current synthesis is still provisional and is shown on-slide with explicit
+caveats until the source verification pass is complete.
 </div>
 
 ::: {.notes}
-Keep the provisional synthesis verbal only at this stage. The current
-speaker-notes-only claims remain: income-backbone reform remains viable,
-multidimensional classification remains viable, and a hybrid architecture is
-plausible but still provisional. These correspond to PC021-PC023 in the
-evidence map.
+Treat the source summaries as provisional working evidence. Income-backbone
+reform remains viable, multidimensional classification remains viable, and a
+hybrid architecture is plausible but still provisional. These correspond to
+PC021-PC023 in the evidence map.
 :::
 
-## Which questions should guide the next phase?
+## Which questions should guide the next phase? {.discussion-slide}
 
 ::: {.question-list}
-1. Which pathway should lead the next phase?
-2. Should we run both pathways in parallel for a limited period?
-3. Is a hybrid architecture more useful than either pathway alone?
-4. Which method family inside each pathway deserves first testing?
+1. Which approach should lead the next phase?
+2. Should we develop both approaches in parallel for a limited period?
+3. Is a hybrid architecture more useful than either approach alone?
+4. Which method family within each approach deserves first empirical work?
 5. What evidence would most help narrow choices quickly?
 :::
 
-## What we want to leave with today
+## What we want to achieve short-term {.outcomes-slide}
 
-- A lead pathway, or a timeboxed case for testing both pathways in parallel
-- One or two method families to examine first within each active pathway
-- A short list of evidence gaps that must be closed before narrowing further
+<div class="outcome-grid">
+  <div class="outcome-item"><span class="point-label">Direction</span>A lead approach, or a case for developing both approaches in parallel</div>
+  <div class="outcome-item"><span class="point-label">First work</span>One or two method families to examine first within each active approach</div>
+  <div class="outcome-item"><span class="point-label">Evidence</span>A short list of evidence gaps that must be closed before narrowing further</div>
+</div>
 
-## Appendix: technical notes if useful
+## Appendix: technical notes if useful {.appendix-slide}
 
 - Definitions and method details
 - Evidence caveats and claim status references
