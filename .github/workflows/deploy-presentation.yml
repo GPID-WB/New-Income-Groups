@@ -1,0 +1,38 @@
+# Created: 2026-08-03
+name: Deploy presentation
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "presentations/output/**"
+      - ".github/workflows/deploy-presentation.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload presentation
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: presentations/output
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
