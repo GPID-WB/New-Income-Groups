@@ -6,7 +6,7 @@ status: draft
 
 # Discussion Grid
 
-| Topic | Pathway 1 view | Pathway 2 view | Parallel option | Timebox / narrowing trigger | Hybrid option | Evidence needed | Data / unit edge case | Owner |
+| Topic | Approach 1 view | Approach 2 view | Parallel option | Timebox / narrowing trigger | Hybrid option | Evidence needed | Data / unit edge case | Owner |
 |---|---|---|---|---|---|---|---|---|
 | Conceptual credibility | | | | | | | | |
 | Communication usability | | | | | | | | |
@@ -17,6 +17,6 @@ status: draft
 
 ## Capture reminders
 
-- If colleagues recommend running both pathways, record the timebox and the condition for narrowing.
+- If colleagues recommend developing both approaches, record the timebox and the condition for narrowing.
 - If colleagues prefer a hybrid architecture, record what the hybrid actually means in operational terms.
 - Note any unresolved treatment of small states, fragile-data contexts, or country-definition edge cases.

@@ -10,36 +10,31 @@ Use these notes to prepare the next empirical-scoping conversation. They are
 more detailed than the slide text and focus on what evidence would narrow the
 method choice quickly.
 
-## Pathway 1
+## Approach 1: income thresholds grounded in development outcomes
 
-### Anchor-based threshold calibration
-- What it is: calibrate thresholds with a small development anchor set.
-- Why test it early: it preserves the operational language colleagues already know.
-- Evidence needed next: anchor-selection rule, sensitivity checks, and historical stability checks.
-- Early stop signal: threshold choices look defensible only under a narrow anchor set.
+### Define, screen, and select indicators
+- What it is: start with income and a broader pool of development outcomes, then select indicators using conceptual relevance, coverage, frequency, and data quality.
+- Practical input: S001 provides candidate examples such as healthy life expectancy, education, safety, poverty, institutional quality, and environmental quality.
+- Method note: machine learning can screen predictive associations with the selected national-accounts measure; association is neither a causal claim nor a normative threshold rule.
 
-### Latent score to threshold mapping
-- What it is: build a development score and map score bands to income thresholds.
-- Why test it early: it makes the threshold rationale more explicit than income alone.
-- Evidence needed next: weighting governance, cutoff governance, and interpretation tests for score bands.
-- Early stop signal: small weighting changes materially reshape the threshold story.
+### Estimate, map, and stress-test
+- What it is: after harmonizing definitions and coverage, examine nonlinearities, breakpoints, and achievement levels in cross-country and intertemporal data, then translate the evidence into round income cutoffs.
+- Evidence focus: compare separate indicators and combined scores, with normalization, weights, aggregation, and compensability pre-specified for any combined score.
+- Sensitivity checks: indicators, deflators, coverage, data vintages, and the full threshold mapping.
+- Governance requirement: publish the update rule and keep the alternative classification distinct from the official series.
 
-## Pathway 2
+## Approach 2: classify development across dimensions
 
 ### Cluster-based typology
 - What it is: group countries by multidimensional similarity.
-- Why test it early: it can surface development profiles that income groups suppress.
-- Evidence needed next: stability checks across specifications and clear descriptions of each resulting cluster.
-- Early stop signal: cluster membership shifts substantially under reasonable specification changes.
+- How it works: standardize selected indicators, choose *k* using substantive and validity evidence, form groups, and report silhouette or gap evidence plus resampling stability before interpreting profiles or comparing years.
 
 ### Composite index with bands
 - What it is: aggregate indicators into an index and assign classification bands.
-- Why test it early: it offers a middle ground between one-dimensional thresholds and open-ended clustering.
-- Evidence needed next: weighting sensitivity, cutoff sensitivity, and a missing-data rule.
-- Early stop signal: minor design changes produce unstable rank or band changes.
+- How it works: normalize indicators, disclose weights, choose linear or geometric aggregation, state whether dimensions are compensable, aggregate into a score, and assign classification bands.
+- Main risk: weights, aggregation, cutoffs, and missing-data rules affect the result.
 
-### Bottleneck rule
+### Minimum standards or bottlenecks
 - What it is: minimum-standard checks across dimensions, possibly with income.
-- Why test it early: it makes weak links visible even when average performance looks strong.
-- Evidence needed next: threshold logic, exception handling, and a defensible missing-data rule.
-- Early stop signal: outcomes depend mainly on arbitrary threshold placements.
+- How it works: set indicator-specific cutoffs and define how many dimensions must meet them, or how many shortfalls trigger classification; this makes weak links visible.
+- Governance requirement: specify exceptions and treatment of missing indicators.
