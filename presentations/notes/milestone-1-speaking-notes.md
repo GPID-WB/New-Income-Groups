@@ -8,10 +8,13 @@ status: draft
 
 ## Slide flow intent
 
-- Slides 1-3: motivate the discussion without implying replacement by default.
-- Slides 4-9: compare pathways and method families in plain language.
-- Slide 10: show evidence direction with explicit caution about provisional status.
-- Slide 11: facilitate decisions, including parallel and hybrid options.
+- Slide 1: title and meeting frame.
+- Slides 2-5: motivate the discussion and establish the shared design criteria.
+- Slides 6-10: compare the two approaches, explain the practical method families, and use the shared rubric.
+- Slides 11-21: present S001 and the S002-S009 contributions, with source-level caveats.
+- Slide 22: identify what the evidence base still needs to settle.
+- Slides 23-24: facilitate decisions, including parallel and hybrid options, and capture the desired outputs.
+- Slide 25: hold technical definitions, caveats, and source pointers.
 
 ## Tone rules
 
@@ -24,3 +27,10 @@ status: draft
 - If participants ask for a single winner too early, redirect to evidence needs.
 - If participants propose hybrids, capture the proposal explicitly in the decision log.
 - Ask for time horizon when discussing parallel work (for example, one sprint vs one quarter).
+
+## Evidence block prompts
+
+- Slide 11: distinguish S001's bounded dashboard and indicator architecture from a classification formula.
+- Slides 12-13: treat the 31 indicators as a candidate pool; do not imply that all should enter the project model.
+- Slides 14-21: state each source's contribution, then separate the source claim from its implication for this project.
+- Keep S009 identified as an internal methodological input rather than peer-reviewed evidence.

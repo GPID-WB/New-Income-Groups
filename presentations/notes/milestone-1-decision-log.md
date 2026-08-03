@@ -16,17 +16,17 @@ status: template
 
 | Decision area | Outcome | Rationale summary | Evidence reference | Follow-up action | Owner | Due date |
 |---|---|---|---|---|---|---|
-| Lead pathway | Pending | | | | | |
+| Lead approach | Pending | | | | | |
 | Parallel pursuit | Pending | | | | | |
 | Parallel timebox | Pending | | | | | |
 | Narrowing trigger | Pending | | | | | |
 | Hybrid architecture | Pending | | | | | |
-| Priority method family by pathway | Pending | | | | | |
+| Priority method family by approach | Pending | | | | | |
 | Key evidence gaps | Pending | | | | | |
 | Unit-of-analysis or data edge cases | Pending | | | | | |
 
 ## Notes
 
 - Use this file as the canonical record of discussion outcomes.
-- Record conditional outcomes explicitly rather than converting them into a false single-pathway decision.
+- Record conditional outcomes explicitly rather than converting them into a false single-approach decision.
 - If outcome implies a new consequential normative choice, update the study normative register.
