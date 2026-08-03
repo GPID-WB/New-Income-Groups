@@ -5,7 +5,8 @@ author: "GPID Team"
 date: "2026-08-02"
 format:
   revealjs:
-    theme: [default, styles.scss]
+    theme: default
+    css: styles.css
 ---
 
 ## Why this meeting {.opening-slide}
